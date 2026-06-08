@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon Footprint Awareness Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Carbon Footprint Awareness Platform</h1>
+        <p>Track, understand and reduce your environmental impact.</p>
+    </header>
+
+    <main>
+        <section class="calculator">
+            <h2>Carbon Calculator</h2>
+            <button onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<label for="transport">Transportation</label>
+
+            <label for="transport">Transportation</label>
+            <select id="transport">
+                <option value="0">Bike</option>
+                <option value="10">Bus</option>
+                <option value="8">Train</option>
+                <option value="25">Car</option>
+            </select>
+
+            <label for="electricity">Monthly Electricity Units</label>
+            <input type="number" id="electricity" placeholder="Enter units">
+
+            <label for="waste">Waste Level</label>
+            <select id="waste">
+                <option value="5">Low</option>
+                <option value="15">Medium</option>
+                <option value="25">High</option>
+            </select>
+
+            <button onclick="calculateFootprint()">
+                Calculate Footprint
+            </button>
+
+            <div id="result"></div>
+            <div id="badge"></div>
+            <div id="tip"></div>
+            <h3>🎯 Carbon Goal</h3>
+<input type="number" id="goalInput" placeholder="Enter target score">
+
+<div id="goalResult"></div>
+
+<h3>📈 Progress</h3>
+<div class="progress-container">
+    <div id="progress-bar"></div>
+</div>
+
+<h3>📜 History</h3>
+<ul id="history"></ul>
+
+<button onclick="downloadReport()">
+    📄 Download Report
+</button>
+                </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
